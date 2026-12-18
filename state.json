@@ -1,8 +1,8 @@
 {
   "root-project/root": "2026-12-17T23:08:52Z",
   "compiler-research/CppInterOp": "2026-12-17T22:44:01Z",
-  "openvinotoolkit/openvino": "2026-12-17T22:46:12Z",
-  "openvinotoolkit/openvino.genai": "2026-12-17T20:23:24Z",
-  "STEllAR-GROUP/hpx": "2026-12-17T22:59:26Z",
-  "llvm/llvm-project": "2026-12-18T00:20:08Z"
+  "openvinotoolkit/openvino": "2026-12-18T05:22:25Z",
+  "openvinotoolkit/openvino.genai": "2026-12-18T04:03:38Z",
+  "STEllAR-GROUP/hpx": "2026-12-18T04:49:11Z",
+  "llvm/llvm-project": "2026-12-18T05:46:49Z"
 }
